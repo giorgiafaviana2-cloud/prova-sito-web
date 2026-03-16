@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    background-color: #F5F5F5;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+header {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 16px;/* il primo numero è definisce il padding top e bottom, il secondo right e left */
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap:16px;
+}
+
+nav a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #D80032;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #000;
+    text-decoration-thickness: 5px;
+    text-decoration-color: red;
+}
+
+.info {
+    background-color: #D80032;
+    padding: 64px 16px;
+}
+
+.info h1 {
+    margin: 0;
+    color: #fff;
+    text-align: center;
+    font-weight: normal;
+    font-size: 68px;
+}
+
+.content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* oppure posso scrivere repeat(3, 1fr) */
+    gap:32px;
+    padding: 96px 16px;
+}
+
+.card img {
+    height: 400px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0; /* sempre in senso orario */
+}
+
+.card p {
+    background-color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+    padding: 16px;
+    border-radius:0 0  8px 8px ; /* sempre in senso orario */
+}
+
+footer {
+    background-color: #90748D;
+    padding: 32px 16px;
+}
+
+footer p {
+    margin: 0;
+    color: #fff;
+    text-align: center;
+}
+
+@media screen and (max-width:600px) {
+    .card {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 16px;
+        align-items: start;
+    }
+
+    .info h1 {
+        font-size: 48px;
+    }
+}
